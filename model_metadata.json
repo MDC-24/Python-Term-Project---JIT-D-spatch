@@ -1,0 +1,51 @@
+{
+  "model_name": "XGBoost (tuned)",
+  "numeric_cols": [
+    "items_count"
+  ],
+  "categorical_cols": [
+    "restaurant_type",
+    "restaurant_primary_category"
+  ],
+  "categories": {
+    "restaurant_type": [
+      "Cafe",
+      "Casual Dining",
+      "Fast Food",
+      "Fine Dining"
+    ],
+    "restaurant_primary_category": [
+      "Asian",
+      "Burger",
+      "Dessert",
+      "Healthy",
+      "Local",
+      "Pizza"
+    ]
+  },
+  "items_range": [
+    1,
+    10
+  ],
+  "test_metrics": {
+    "Test MAE": 2.7478,
+    "Test RMSE": 3.4291,
+    "Test R²": 0.7745
+  },
+  "error_quantiles_10_90": [
+    -4.19,
+    4.42
+  ],
+  "noise_floor_rmse": 3.4106,
+  "global_mean_prep_time": 15.563872280880295,
+  "type_mean_prep_time": {
+    "Cafe": 11.8279,
+    "Casual Dining": 18.9943,
+    "Fast Food": 14.4409,
+    "Fine Dining": 28.6942
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  }
+}

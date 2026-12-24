@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.10,<1.11
+xgboost>=3.5,<4
+joblib>=1.4
+matplotlib>=3.9
+seaborn>=0.13
+requests>=2.32
+osmnx>=2.0
+geopandas>=1.0
+shapely>=2.0
+plotly>=5.24
+pydeck>=0.9
+streamlit==1.69.0
+jupyter>=1.0

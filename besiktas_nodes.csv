@@ -1,0 +1,61 @@
+node_id,kind,lat,lon,neighbourhood,restaurant_type,restaurant_primary_category
+R01,restaurant,41.042712,29.005852,Çarşı,Fast Food,Burger
+R02,restaurant,41.043267,29.006379,Çarşı,Fast Food,Local
+R03,restaurant,41.042752,29.006601,Çarşı,Cafe,Dessert
+R04,restaurant,41.040732,29.00157,Akaretler,Cafe,Burger
+R05,restaurant,41.042591,29.000408,Akaretler,Fine Dining,Asian
+R06,restaurant,41.048337,29.007598,Yıldız,Fast Food,Asian
+R07,restaurant,41.047685,29.025896,Ortaköy,Fast Food,Dessert
+R08,restaurant,41.047891,29.026342,Ortaköy,Casual Dining,Burger
+R09,restaurant,41.06732,29.042919,Arnavutköy,Casual Dining,Local
+R10,restaurant,41.07715,29.042917,Bebek,Casual Dining,Healthy
+R11,restaurant,41.076433,29.042957,Bebek,Cafe,Asian
+R12,restaurant,41.079774,29.03256,Etiler,Casual Dining,Dessert
+R13,restaurant,41.079558,29.033166,Etiler,Casual Dining,Asian
+R14,restaurant,41.076104,29.014814,Levent,Fast Food,Pizza
+R15,restaurant,41.080991,29.014929,Levent,Casual Dining,Pizza
+C01,customer,41.075382,29.037593,Etiler,,
+C02,customer,41.053639,29.016465,Ulus,,
+C03,customer,41.078437,29.032651,Etiler,,
+C04,customer,41.051507,29.030961,Ortaköy,,
+C05,customer,41.082156,29.045901,Bebek,,
+C06,customer,41.080087,29.032161,Etiler,,
+C07,customer,41.054272,29.012412,Yıldız,,
+C08,customer,41.078478,29.0354,Etiler,,
+C09,customer,41.044225,29.008976,Çarşı,,
+C10,customer,41.060827,29.02197,Ulus,,
+C11,customer,41.080496,29.04621,Bebek,,
+C12,customer,41.080985,29.034025,Etiler,,
+C13,customer,41.042091,29.002668,Akaretler,,
+C14,customer,41.070242,29.04146,Bebek,,
+C15,customer,41.04486,29.00721,Çarşı,,
+C16,customer,41.076071,29.043213,Bebek,,
+C17,customer,41.041488,29.004518,Çarşı,,
+C18,customer,41.063943,29.021233,Ulus,,
+C19,customer,41.061557,29.038001,Kuruçeşme,,
+C20,customer,41.047996,29.024311,Ortaköy,,
+C21,customer,41.069554,29.035995,Bebek,,
+C22,customer,41.060423,29.031755,Ulus,,
+C23,customer,41.083346,29.027057,Etiler,,
+C24,customer,41.045447,29.010636,Yıldız,,
+C25,customer,41.064357,29.034718,Arnavutköy,,
+C26,customer,41.060471,29.027334,Ulus,,
+C27,customer,41.084311,29.041587,Bebek,,
+C28,customer,41.043579,29.007985,Çarşı,,
+C29,customer,41.062748,29.037208,Kuruçeşme,,
+C30,customer,41.075814,29.034215,Bebek,,
+C31,customer,41.071736,29.037573,Kuruçeşme,,
+C32,customer,41.048452,29.007953,Yıldız,,
+C33,customer,41.047298,29.007189,Çarşı,,
+C34,customer,41.037984,28.995654,Çarşı,,
+C35,customer,41.084869,29.02881,Etiler,,
+C36,customer,41.059538,29.031211,Kuruçeşme,,
+C37,customer,41.040365,28.999327,Çarşı,,
+C38,customer,41.080474,29.024205,Levent,,
+C39,customer,41.08302,29.025334,Akatlar,,
+C40,customer,41.049946,29.010512,Yıldız,,
+H01,hub,41.042662,29.006782,Çarşı,,
+H02,hub,41.079554,29.013921,Levent,,
+H03,hub,41.04845,29.026195,Ortaköy,,
+H04,hub,41.079984,29.033026,Etiler,,
+H05,hub,41.077038,29.043184,Bebek,,
