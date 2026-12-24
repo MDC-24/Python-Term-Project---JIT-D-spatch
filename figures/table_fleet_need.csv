@@ -1,0 +1,10 @@
+Goal,Orders,Static EPT,ML JIT,ML + 3 min buffer,No forecast
+Average delivery within 30 min,45,10,9,9,8
+Average delivery within 30 min,90,18,16,16,15
+Average delivery within 30 min,135,25,23,23,21
+85% of orders on time,45,9,8,8,8
+85% of orders on time,90,16,15,15,14
+85% of orders on time,135,22,22,22,20
+90% of orders on time,45,10,10,9,9
+90% of orders on time,90,17,17,17,15
+90% of orders on time,135,25,24,24,22

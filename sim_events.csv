@@ -1,0 +1,381 @@
+minute,scenario,event_type,message
+1,Static EPT,ORDER_PLACED,18:01 — Order #1 placed at R04 (estimated prep 12 min)
+5,Static EPT,ORDER_PLACED,18:05 — Order #2 placed at R04 (estimated prep 12 min)
+11,Static EPT,ORDER_PLACED,18:11 — Order #3 placed at R08 (estimated prep 19 min)
+11,Static EPT,DISPATCHED,18:11 — Courier K01 dispatched to R04 for #1 (2 min away)
+12,Static EPT,PICKED_UP,"18:12 — Courier K01 picked up #1, food waited 6 min"
+13,Static EPT,ORDER_PLACED,18:13 — Order #4 placed at R11 (estimated prep 12 min)
+15,Static EPT,DISPATCHED,18:15 — Courier K06 dispatched to R04 for #2 (2 min away)
+16,Static EPT,COURIER_WAITING,"18:16 — Courier K06 waits at R04, food #2 not ready"
+17,Static EPT,ORDER_PLACED,18:17 — Order #5 placed at R01 (estimated prep 14 min)
+20,Static EPT,ORDER_PLACED,18:20 — Order #6 placed at R04 (estimated prep 12 min)
+20,Static EPT,ORDER_PLACED,18:20 — Order #7 placed at R03 (estimated prep 12 min)
+23,Static EPT,DISPATCHED,18:23 — Courier K03 dispatched to R04 for #6 (9 min away)
+23,Static EPT,DELIVERED,18:23 — Order #1 delivered in 22 min
+24,Static EPT,DISPATCHED,18:24 — Courier K05 dispatched to R11 for #4 (1 min away)
+24,Static EPT,COURIER_WAITING,"18:24 — Courier K05 waits at R11, food #4 not ready"
+26,Static EPT,PICKED_UP,18:26 — Courier K06 picked up #2
+29,Static EPT,DISPATCHED,18:29 — Courier K04 dispatched to R03 for #7 (18 min away)
+29,Static EPT,ORDER_PLACED,18:29 — Order #8 placed at R03 (estimated prep 12 min)
+29,Static EPT,DISPATCHED,18:29 — Courier K02 dispatched to R03 for #8 (19 min away)
+29,Static EPT,DISPATCHED,18:29 — Courier K01 dispatched to R01 for #5 (2 min away)
+29,Static EPT,DISPATCHED,18:29 — Courier K08 dispatched to R08 for #3 (0 min away)
+29,Static EPT,COURIER_WAITING,"18:29 — Courier K08 waits at R08, food #3 not ready"
+31,Static EPT,PICKED_UP,"18:31 — Courier K01 picked up #5, food waited 4 min"
+31,Static EPT,COURIER_WAITING,"18:31 — Courier K03 waits at R04, food #6 not ready"
+33,Static EPT,PICKED_UP,18:33 — Courier K03 picked up #6
+33,Static EPT,DELIVERED,18:33 — Order #2 delivered in 29 min
+34,Static EPT,PICKED_UP,18:34 — Courier K08 picked up #3
+35,Static EPT,ORDER_PLACED,18:35 — Order #9 placed at R12 (estimated prep 19 min)
+36,Static EPT,ORDER_PLACED,18:36 — Order #10 placed at R10 (estimated prep 19 min)
+36,Static EPT,DELIVERED,18:36 — Order #6 delivered in 17 min
+38,Static EPT,PICKED_UP,18:38 — Courier K05 picked up #4
+40,Static EPT,DELIVERED,18:40 — Order #5 delivered in 24 min
+41,Static EPT,ORDER_PLACED,18:41 — Order #11 placed at R07 (estimated prep 14 min)
+43,Static EPT,ORDER_PLACED,18:43 — Order #12 placed at R15 (estimated prep 19 min)
+43,Static EPT,DISPATCHED,18:43 — Courier K07 dispatched to R10 for #10 (11 min away)
+44,Static EPT,DISPATCHED,18:44 — Courier K03 dispatched to R12 for #9 (19 min away)
+44,Static EPT,DELIVERED,18:44 — Order #4 delivered in 32 min
+44,Static EPT,DISPATCHED,18:44 — Courier K01 dispatched to R15 for #12 (17 min away)
+45,Static EPT,DISPATCHED,18:45 — Courier K06 dispatched to R07 for #11 (10 min away)
+46,Static EPT,DELIVERED,18:46 — Order #3 delivered in 35 min
+47,Static EPT,PICKED_UP,"18:47 — Courier K04 picked up #7, food waited 17 min"
+48,Static EPT,PICKED_UP,"18:48 — Courier K02 picked up #8, food waited 10 min"
+54,Static EPT,DELIVERED,18:54 — Order #7 delivered in 35 min
+54,Static EPT,COURIER_WAITING,"18:54 — Courier K07 waits at R10, food #10 not ready"
+55,Static EPT,COURIER_WAITING,"18:55 — Courier K06 waits at R07, food #11 not ready"
+58,Static EPT,PICKED_UP,18:58 — Courier K06 picked up #11
+58,Static EPT,ORDER_PLACED,18:58 — Order #13 placed at R04 (estimated prep 12 min)
+61,Static EPT,PICKED_UP,"19:01 — Courier K01 picked up #12, food waited 6 min"
+62,Static EPT,PICKED_UP,"19:02 — Courier K03 picked up #9, food waited 14 min"
+63,Static EPT,DELIVERED,19:03 — Order #8 delivered in 35 min
+64,Static EPT,DISPATCHED,19:04 — Courier K04 dispatched to R04 for #13 (5 min away)
+65,Static EPT,ORDER_PLACED,19:05 — Order #14 placed at R10 (estimated prep 19 min)
+65,Static EPT,ORDER_PLACED,19:05 — Order #15 placed at R04 (estimated prep 12 min)
+65,Static EPT,DISPATCHED,19:05 — Courier K02 dispatched to R04 for #15 (14 min away)
+68,Static EPT,ORDER_PLACED,19:08 — Order #16 placed at R12 (estimated prep 19 min)
+69,Static EPT,PICKED_UP,"19:09 — Courier K04 picked up #13, food waited 7 min"
+70,Static EPT,PICKED_UP,19:10 — Courier K07 picked up #10
+70,Static EPT,ORDER_PLACED,19:10 — Order #17 placed at R02 (estimated prep 14 min)
+70,Static EPT,DISPATCHED,19:10 — Courier K08 dispatched to R02 for #17 (16 min away)
+70,Static EPT,ORDER_PLACED,19:10 — Order #18 placed at R01 (estimated prep 14 min)
+70,Static EPT,DISPATCHED,19:10 — Courier K05 dispatched to R01 for #18 (20 min away)
+70,Static EPT,DELIVERED,19:10 — Order #11 delivered in 29 min
+71,Static EPT,DISPATCHED,19:11 — Courier K06 dispatched to R10 for #14 (19 min away)
+73,Static EPT,DELIVERED,19:13 — Order #9 delivered in 39 min
+75,Static EPT,ORDER_PLACED,19:15 — Order #19 placed at R07 (estimated prep 14 min)
+75,Static EPT,DISPATCHED,19:15 — Courier K03 dispatched to R07 for #19 (23 min away)
+77,Static EPT,DELIVERED,19:17 — Order #10 delivered in 41 min
+77,Static EPT,DELIVERED,19:17 — Order #12 delivered in 34 min
+79,Static EPT,PICKED_UP,19:19 — Courier K02 picked up #15
+79,Static EPT,DISPATCHED,19:19 — Courier K07 dispatched to R12 for #16 (7 min away)
+82,Static EPT,DELIVERED,19:22 — Order #13 delivered in 25 min
+83,Static EPT,ORDER_PLACED,19:23 — Order #20 placed at R15 (estimated prep 19 min)
+83,Static EPT,ORDER_PLACED,19:23 — Order #21 placed at R04 (estimated prep 12 min)
+83,Static EPT,ORDER_PLACED,19:23 — Order #22 placed at R04 (estimated prep 12 min)
+84,Static EPT,DISPATCHED,19:24 — Courier K01 dispatched to R04 for #22 (15 min away)
+84,Static EPT,ORDER_PLACED,19:24 — Order #23 placed at R02 (estimated prep 14 min)
+84,Static EPT,ORDER_PLACED,19:24 — Order #24 placed at R10 (estimated prep 19 min)
+84,Static EPT,DISPATCHED,19:24 — Courier K04 dispatched to R04 for #21 (10 min away)
+84,Static EPT,DELIVERED,19:24 — Order #15 delivered in 20 min
+85,Static EPT,DISPATCHED,19:25 — Courier K02 dispatched to R15 for #20 (20 min away)
+85,Static EPT,ORDER_PLACED,19:25 — Order #25 placed at R01 (estimated prep 14 min)
+86,Static EPT,ORDER_PLACED,19:26 — Order #26 placed at R10 (estimated prep 19 min)
+86,Static EPT,PICKED_UP,"19:26 — Courier K08 picked up #17, food waited 6 min"
+86,Static EPT,COURIER_WAITING,"19:26 — Courier K07 waits at R12, food #16 not ready"
+90,Static EPT,PICKED_UP,"19:30 — Courier K05 picked up #18, food waited 15 min"
+90,Static EPT,PICKED_UP,"19:30 — Courier K06 picked up #14, food waited 2 min"
+94,Static EPT,DELIVERED,19:34 — Order #18 delivered in 24 min
+94,Static EPT,PICKED_UP,"19:34 — Courier K04 picked up #21, food waited 3 min"
+95,Static EPT,DISPATCHED,19:35 — Courier K05 dispatched to R02 for #23 (6 min away)
+95,Static EPT,ORDER_PLACED,19:35 — Order #27 placed at R02 (estimated prep 14 min)
+95,Static EPT,ORDER_PLACED,19:35 — Order #28 placed at R02 (estimated prep 14 min)
+97,Static EPT,DELIVERED,19:37 — Order #14 delivered in 33 min
+98,Static EPT,ORDER_PLACED,19:38 — Order #29 placed at R04 (estimated prep 12 min)
+98,Static EPT,PICKED_UP,"19:38 — Courier K03 picked up #19, food waited 14 min"
+98,Static EPT,DISPATCHED,19:38 — Courier K06 dispatched to R10 for #24 (4 min away)
+98,Static EPT,DELIVERED,19:38 — Order #21 delivered in 16 min
+99,Static EPT,DISPATCHED,19:39 — Courier K04 dispatched to R01 for #25 (2 min away)
+99,Static EPT,ORDER_PLACED,19:39 — Order #30 placed at R03 (estimated prep 12 min)
+99,Static EPT,PICKED_UP,"19:39 — Courier K01 picked up #22, food waited 9 min"
+100,Static EPT,ORDER_PLACED,19:40 — Order #31 placed at R14 (estimated prep 14 min)
+100,Static EPT,COURIER_WAITING,"19:40 — Courier K05 waits at R02, food #23 not ready"
+101,Static EPT,COURIER_WAITING,"19:41 — Courier K04 waits at R01, food #25 not ready"
+102,Static EPT,ORDER_PLACED,19:42 — Order #32 placed at R07 (estimated prep 14 min)
+102,Static EPT,DELIVERED,19:42 — Order #17 delivered in 33 min
+102,Static EPT,COURIER_WAITING,"19:42 — Courier K06 waits at R10, food #24 not ready"
+103,Static EPT,PICKED_UP,19:43 — Courier K06 picked up #24
+103,Static EPT,DISPATCHED,19:43 — Courier K08 dispatched to R10 for #26 (15 min away)
+104,Static EPT,DELIVERED,19:44 — Order #22 delivered in 22 min
+104,Static EPT,PICKED_UP,"19:44 — Courier K02 picked up #20, food waited 15 min"
+105,Static EPT,PICKED_UP,19:45 — Courier K04 picked up #25
+105,Static EPT,DISPATCHED,19:45 — Courier K01 dispatched to R14 for #31 (13 min away)
+105,Static EPT,ORDER_PLACED,19:45 — Order #33 placed at R04 (estimated prep 12 min)
+110,Static EPT,DELIVERED,19:50 — Order #19 delivered in 35 min
+111,Static EPT,DISPATCHED,19:51 — Courier K03 dispatched to R02 for #27 (4 min away)
+112,Static EPT,DELIVERED,19:52 — Order #24 delivered in 29 min
+113,Static EPT,PICKED_UP,19:53 — Courier K07 picked up #16
+113,Static EPT,DISPATCHED,19:53 — Courier K06 dispatched to R02 for #28 (20 min away)
+114,Static EPT,ORDER_PLACED,19:54 — Order #34 placed at R07 (estimated prep 14 min)
+114,Static EPT,PICKED_UP,"19:54 — Courier K03 picked up #27, food waited 11 min"
+115,Static EPT,DELIVERED,19:55 — Order #25 delivered in 31 min
+116,Static EPT,PICKED_UP,19:56 — Courier K05 picked up #23
+116,Static EPT,DISPATCHED,19:56 — Courier K04 dispatched to R04 for #29 (6 min away)
+116,Static EPT,DELIVERED,19:56 — Order #20 delivered in 34 min
+116,Static EPT,DELIVERED,19:56 — Order #16 delivered in 49 min
+117,Static EPT,DISPATCHED,19:57 — Courier K07 dispatched to R03 for #30 (18 min away)
+117,Static EPT,DISPATCHED,19:57 — Courier K02 dispatched to R07 for #32 (19 min away)
+117,Static EPT,ORDER_PLACED,19:57 — Order #35 placed at R01 (estimated prep 14 min)
+117,Static EPT,ORDER_PLACED,19:57 — Order #36 placed at R03 (estimated prep 12 min)
+117,Static EPT,PICKED_UP,"19:57 — Courier K08 picked up #26, food waited 18 min"
+118,Static EPT,ORDER_PLACED,19:58 — Order #37 placed at R04 (estimated prep 12 min)
+118,Static EPT,PICKED_UP,"19:58 — Courier K01 picked up #31, food waited 7 min"
+119,Static EPT,ORDER_PLACED,19:59 — Order #38 placed at R06 (estimated prep 14 min)
+120,Static EPT,ORDER_PLACED,20:00 — Order #39 placed at R12 (estimated prep 19 min)
+120,Static EPT,ORDER_PLACED,20:00 — Order #40 placed at R07 (estimated prep 14 min)
+121,Static EPT,PICKED_UP,"20:01 — Courier K04 picked up #29, food waited 3 min"
+121,Static EPT,DELIVERED,20:01 — Order #27 delivered in 27 min
+122,Static EPT,DISPATCHED,20:02 — Courier K03 dispatched to R04 for #33 (5 min away)
+124,Static EPT,ORDER_PLACED,20:04 — Order #41 placed at R02 (estimated prep 14 min)
+124,Static EPT,ORDER_PLACED,20:04 — Order #42 placed at R10 (estimated prep 19 min)
+125,Static EPT,DELIVERED,20:05 — Order #29 delivered in 28 min
+125,Static EPT,DELIVERED,20:05 — Order #26 delivered in 40 min
+126,Static EPT,DISPATCHED,20:06 — Courier K04 dispatched to R07 for #34 (7 min away)
+126,Static EPT,DISPATCHED,20:06 — Courier K08 dispatched to R01 for #35 (19 min away)
+126,Static EPT,ORDER_PLACED,20:06 — Order #43 placed at R01 (estimated prep 14 min)
+126,Static EPT,DELIVERED,20:06 — Order #23 delivered in 42 min
+127,Static EPT,DISPATCHED,20:07 — Courier K05 dispatched to R03 for #36 (7 min away)
+127,Static EPT,PICKED_UP,"20:07 — Courier K03 picked up #33, food waited 13 min"
+128,Static EPT,ORDER_PLACED,20:08 — Order #44 placed at R01 (estimated prep 14 min)
+132,Static EPT,DELIVERED,20:12 — Order #31 delivered in 33 min
+132,Static EPT,PICKED_UP,"20:12 — Courier K04 picked up #34, food waited 12 min"
+133,Static EPT,DISPATCHED,20:13 — Courier K01 dispatched to R04 for #37 (24 min away)
+133,Static EPT,PICKED_UP,"20:13 — Courier K06 picked up #28, food waited 8 min"
+134,Static EPT,ORDER_PLACED,20:14 — Order #45 placed at R06 (estimated prep 14 min)
+134,Static EPT,PICKED_UP,"20:14 — Courier K05 picked up #36, food waited 3 min"
+134,Static EPT,DELIVERED,20:14 — Order #33 delivered in 30 min
+135,Static EPT,DISPATCHED,20:15 — Courier K03 dispatched to R06 for #38 (8 min away)
+135,Static EPT,PICKED_UP,"20:15 — Courier K07 picked up #30, food waited 17 min"
+135,Static EPT,PICKED_UP,"20:15 — Courier K02 picked up #32, food waited 16 min"
+137,Static EPT,DELIVERED,20:17 — Order #28 delivered in 42 min
+138,Static EPT,DISPATCHED,20:18 — Courier K06 dispatched to R12 for #39 (18 min away)
+140,Static EPT,DELIVERED,20:20 — Order #30 delivered in 42 min
+141,Static EPT,DISPATCHED,20:21 — Courier K07 dispatched to R07 for #40 (7 min away)
+142,Static EPT,PICKED_UP,"20:22 — Courier K03 picked up #38, food waited 2 min"
+142,Static EPT,DELIVERED,20:22 — Order #34 delivered in 29 min
+143,Static EPT,DISPATCHED,20:23 — Courier K04 dispatched to R02 for #41 (1 min away)
+144,Static EPT,PICKED_UP,"20:24 — Courier K04 picked up #41, food waited 12 min"
+144,Static EPT,PICKED_UP,"20:24 — Courier K08 picked up #35, food waited 19 min"
+145,Static EPT,DELIVERED,20:25 — Order #36 delivered in 28 min
+146,Static EPT,DISPATCHED,20:26 — Courier K05 dispatched to R10 for #42 (19 min away)
+147,Static EPT,PICKED_UP,"20:27 — Courier K07 picked up #40, food waited 12 min"
+149,Static EPT,DELIVERED,20:29 — Order #32 delivered in 48 min
+150,Static EPT,DISPATCHED,20:30 — Courier K02 dispatched to R01 for #43 (2 min away)
+151,Static EPT,PICKED_UP,"20:31 — Courier K02 picked up #43, food waited 21 min"
+153,Static EPT,DELIVERED,20:33 — Order #41 delivered in 29 min
+154,Static EPT,DISPATCHED,20:34 — Courier K04 dispatched to R01 for #44 (2 min away)
+154,Static EPT,DELIVERED,20:34 — Order #35 delivered in 37 min
+155,Static EPT,DISPATCHED,20:35 — Courier K08 dispatched to R06 for #45 (5 min away)
+155,Static EPT,PICKED_UP,"20:35 — Courier K06 picked up #39, food waited 18 min"
+155,Static EPT,PICKED_UP,"20:35 — Courier K04 picked up #44, food waited 11 min"
+157,Static EPT,PICKED_UP,"20:37 — Courier K01 picked up #37, food waited 28 min"
+157,Static EPT,DELIVERED,20:37 — Order #38 delivered in 39 min
+158,Static EPT,DELIVERED,20:38 — Order #43 delivered in 32 min
+159,Static EPT,PICKED_UP,"20:39 — Courier K08 picked up #45, food waited 12 min"
+160,Static EPT,DELIVERED,20:40 — Order #39 delivered in 40 min
+161,Static EPT,DELIVERED,20:41 — Order #40 delivered in 42 min
+163,Static EPT,DELIVERED,20:43 — Order #44 delivered in 36 min
+164,Static EPT,PICKED_UP,"20:44 — Courier K05 picked up #42, food waited 22 min"
+166,Static EPT,DELIVERED,20:46 — Order #45 delivered in 32 min
+168,Static EPT,DELIVERED,20:48 — Order #42 delivered in 44 min
+168,Static EPT,DELIVERED,20:48 — Order #37 delivered in 51 min
+1,ML JIT,ORDER_PLACED,18:01 — Order #1 placed at R04 (estimated prep 10 min)
+5,ML JIT,ORDER_PLACED,18:05 — Order #2 placed at R04 (estimated prep 18 min)
+9,ML JIT,DISPATCHED,18:09 — Courier K01 dispatched to R04 for #1 (2 min away)
+11,ML JIT,ORDER_PLACED,18:11 — Order #3 placed at R08 (estimated prep 23 min)
+11,ML JIT,PICKED_UP,"18:11 — Courier K01 picked up #1, food waited 4 min"
+13,ML JIT,ORDER_PLACED,18:13 — Order #4 placed at R11 (estimated prep 26 min)
+17,ML JIT,ORDER_PLACED,18:17 — Order #5 placed at R01 (estimated prep 10 min)
+20,ML JIT,ORDER_PLACED,18:20 — Order #6 placed at R04 (estimated prep 8 min)
+20,ML JIT,ORDER_PLACED,18:20 — Order #7 placed at R03 (estimated prep 10 min)
+21,ML JIT,DISPATCHED,18:21 — Courier K03 dispatched to R01 for #5 (7 min away)
+21,ML JIT,DISPATCHED,18:21 — Courier K08 dispatched to R04 for #6 (9 min away)
+21,ML JIT,DISPATCHED,18:21 — Courier K04 dispatched to R03 for #7 (18 min away)
+21,ML JIT,DISPATCHED,18:21 — Courier K06 dispatched to R04 for #2 (2 min away)
+21,ML JIT,DELIVERED,18:21 — Order #1 delivered in 20 min
+22,ML JIT,COURIER_WAITING,"18:22 — Courier K06 waits at R04, food #2 not ready"
+25,ML JIT,DISPATCHED,18:25 — Courier K01 dispatched to R08 for #3 (9 min away)
+26,ML JIT,PICKED_UP,18:26 — Courier K06 picked up #2
+28,ML JIT,PICKED_UP,"18:28 — Courier K03 picked up #5, food waited 1 min"
+29,ML JIT,ORDER_PLACED,18:29 — Order #8 placed at R03 (estimated prep 10 min)
+29,ML JIT,DISPATCHED,18:29 — Courier K02 dispatched to R03 for #8 (19 min away)
+29,ML JIT,COURIER_WAITING,"18:29 — Courier K08 waits at R04, food #6 not ready"
+33,ML JIT,PICKED_UP,18:33 — Courier K08 picked up #6
+33,ML JIT,DELIVERED,18:33 — Order #2 delivered in 29 min
+33,ML JIT,COURIER_WAITING,"18:33 — Courier K01 waits at R08, food #3 not ready"
+34,ML JIT,PICKED_UP,18:34 — Courier K01 picked up #3
+35,ML JIT,ORDER_PLACED,18:35 — Order #9 placed at R12 (estimated prep 12 min)
+36,ML JIT,ORDER_PLACED,18:36 — Order #10 placed at R10 (estimated prep 33 min)
+36,ML JIT,DELIVERED,18:36 — Order #6 delivered in 17 min
+37,ML JIT,DELIVERED,18:37 — Order #5 delivered in 20 min
+38,ML JIT,DISPATCHED,18:38 — Courier K05 dispatched to R11 for #4 (1 min away)
+38,ML JIT,PICKED_UP,18:38 — Courier K05 picked up #4
+39,ML JIT,PICKED_UP,"18:39 — Courier K04 picked up #7, food waited 9 min"
+39,ML JIT,DISPATCHED,18:39 — Courier K07 dispatched to R12 for #9 (7 min away)
+41,ML JIT,ORDER_PLACED,18:41 — Order #11 placed at R07 (estimated prep 14 min)
+43,ML JIT,ORDER_PLACED,18:43 — Order #12 placed at R15 (estimated prep 16 min)
+43,ML JIT,DISPATCHED,18:43 — Courier K08 dispatched to R15 for #12 (17 min away)
+45,ML JIT,DISPATCHED,18:45 — Courier K06 dispatched to R07 for #11 (10 min away)
+45,ML JIT,DISPATCHED,18:45 — Courier K03 dispatched to R10 for #10 (23 min away)
+45,ML JIT,DELIVERED,18:45 — Order #4 delivered in 33 min
+46,ML JIT,DELIVERED,18:46 — Order #3 delivered in 35 min
+46,ML JIT,DELIVERED,18:46 — Order #7 delivered in 27 min
+47,ML JIT,COURIER_WAITING,"18:47 — Courier K07 waits at R12, food #9 not ready"
+48,ML JIT,PICKED_UP,"18:48 — Courier K02 picked up #8, food waited 10 min"
+49,ML JIT,PICKED_UP,18:49 — Courier K07 picked up #9
+55,ML JIT,COURIER_WAITING,"18:55 — Courier K06 waits at R07, food #11 not ready"
+58,ML JIT,PICKED_UP,18:58 — Courier K06 picked up #11
+58,ML JIT,ORDER_PLACED,18:58 — Order #13 placed at R04 (estimated prep 8 min)
+59,ML JIT,DELIVERED,18:59 — Order #9 delivered in 25 min
+59,ML JIT,PICKED_UP,"18:59 — Courier K08 picked up #12, food waited 4 min"
+60,ML JIT,DISPATCHED,19:00 — Courier K04 dispatched to R04 for #13 (5 min away)
+63,ML JIT,DELIVERED,19:03 — Order #8 delivered in 35 min
+65,ML JIT,ORDER_PLACED,19:05 — Order #14 placed at R10 (estimated prep 23 min)
+65,ML JIT,ORDER_PLACED,19:05 — Order #15 placed at R04 (estimated prep 14 min)
+65,ML JIT,DISPATCHED,19:05 — Courier K02 dispatched to R04 for #15 (14 min away)
+66,ML JIT,PICKED_UP,"19:06 — Courier K04 picked up #13, food waited 3 min"
+68,ML JIT,ORDER_PLACED,19:08 — Order #16 placed at R12 (estimated prep 37 min)
+68,ML JIT,COURIER_WAITING,"19:08 — Courier K03 waits at R10, food #10 not ready"
+70,ML JIT,PICKED_UP,19:10 — Courier K03 picked up #10
+70,ML JIT,ORDER_PLACED,19:10 — Order #17 placed at R02 (estimated prep 10 min)
+70,ML JIT,DISPATCHED,19:10 — Courier K01 dispatched to R02 for #17 (16 min away)
+70,ML JIT,ORDER_PLACED,19:10 — Order #18 placed at R01 (estimated prep 10 min)
+70,ML JIT,DISPATCHED,19:10 — Courier K05 dispatched to R01 for #18 (20 min away)
+70,ML JIT,DELIVERED,19:10 — Order #11 delivered in 29 min
+75,ML JIT,ORDER_PLACED,19:15 — Order #19 placed at R07 (estimated prep 12 min)
+75,ML JIT,DELIVERED,19:15 — Order #12 delivered in 32 min
+77,ML JIT,DELIVERED,19:17 — Order #10 delivered in 41 min
+78,ML JIT,DELIVERED,19:18 — Order #13 delivered in 21 min
+79,ML JIT,PICKED_UP,19:19 — Courier K02 picked up #15
+80,ML JIT,DISPATCHED,19:20 — Courier K04 dispatched to R07 for #19 (7 min away)
+83,ML JIT,ORDER_PLACED,19:23 — Order #20 placed at R15 (estimated prep 12 min)
+83,ML JIT,ORDER_PLACED,19:23 — Order #21 placed at R04 (estimated prep 12 min)
+83,ML JIT,ORDER_PLACED,19:23 — Order #22 placed at R04 (estimated prep 10 min)
+83,ML JIT,DISPATCHED,19:23 — Courier K03 dispatched to R15 for #20 (12 min away)
+84,ML JIT,ORDER_PLACED,19:24 — Order #23 placed at R02 (estimated prep 32 min)
+84,ML JIT,ORDER_PLACED,19:24 — Order #24 placed at R10 (estimated prep 16 min)
+84,ML JIT,DISPATCHED,19:24 — Courier K07 dispatched to R10 for #14 (3 min away)
+84,ML JIT,DELIVERED,19:24 — Order #15 delivered in 20 min
+85,ML JIT,ORDER_PLACED,19:25 — Order #25 placed at R01 (estimated prep 14 min)
+85,ML JIT,DISPATCHED,19:25 — Courier K08 dispatched to R10 for #24 (15 min away)
+86,ML JIT,ORDER_PLACED,19:26 — Order #26 placed at R10 (estimated prep 16 min)
+86,ML JIT,DISPATCHED,19:26 — Courier K06 dispatched to R10 for #26 (19 min away)
+86,ML JIT,PICKED_UP,"19:26 — Courier K01 picked up #17, food waited 6 min"
+87,ML JIT,DISPATCHED,19:27 — Courier K02 dispatched to R12 for #16 (22 min away)
+87,ML JIT,PICKED_UP,"19:27 — Courier K04 picked up #19, food waited 3 min"
+87,ML JIT,COURIER_WAITING,"19:27 — Courier K07 waits at R10, food #14 not ready"
+88,ML JIT,PICKED_UP,19:28 — Courier K07 picked up #14
+90,ML JIT,PICKED_UP,"19:30 — Courier K05 picked up #18, food waited 15 min"
+94,ML JIT,DELIVERED,19:34 — Order #18 delivered in 24 min
+95,ML JIT,DISPATCHED,19:35 — Courier K05 dispatched to R04 for #21 (3 min away)
+95,ML JIT,ORDER_PLACED,19:35 — Order #27 placed at R02 (estimated prep 10 min)
+95,ML JIT,ORDER_PLACED,19:35 — Order #28 placed at R02 (estimated prep 27 min)
+95,ML JIT,PICKED_UP,"19:35 — Courier K03 picked up #20, food waited 5 min"
+95,ML JIT,DELIVERED,19:35 — Order #14 delivered in 30 min
+96,ML JIT,DISPATCHED,19:36 — Courier K07 dispatched to R04 for #22 (20 min away)
+97,ML JIT,PICKED_UP,"19:37 — Courier K05 picked up #21, food waited 6 min"
+98,ML JIT,ORDER_PLACED,19:38 — Order #29 placed at R04 (estimated prep 16 min)
+99,ML JIT,ORDER_PLACED,19:39 — Order #30 placed at R03 (estimated prep 14 min)
+99,ML JIT,DELIVERED,19:39 — Order #19 delivered in 24 min
+99,ML JIT,COURIER_WAITING,"19:39 — Courier K08 waits at R10, food #24 not ready"
+100,ML JIT,DISPATCHED,19:40 — Courier K04 dispatched to R01 for #25 (4 min away)
+100,ML JIT,ORDER_PLACED,19:40 — Order #31 placed at R14 (estimated prep 10 min)
+101,ML JIT,DELIVERED,19:41 — Order #21 delivered in 19 min
+102,ML JIT,DISPATCHED,19:42 — Courier K05 dispatched to R14 for #31 (15 min away)
+102,ML JIT,ORDER_PLACED,19:42 — Order #32 placed at R07 (estimated prep 22 min)
+102,ML JIT,DELIVERED,19:42 — Order #17 delivered in 33 min
+103,ML JIT,DISPATCHED,19:43 — Courier K01 dispatched to R02 for #23 (13 min away)
+103,ML JIT,PICKED_UP,19:43 — Courier K08 picked up #24
+103,ML JIT,COURIER_WAITING,"19:43 — Courier K04 waits at R01, food #25 not ready"
+105,ML JIT,PICKED_UP,19:45 — Courier K04 picked up #25
+105,ML JIT,ORDER_PLACED,19:45 — Order #33 placed at R04 (estimated prep 8 min)
+105,ML JIT,PICKED_UP,"19:45 — Courier K06 picked up #26, food waited 5 min"
+106,ML JIT,DELIVERED,19:46 — Order #20 delivered in 24 min
+107,ML JIT,DISPATCHED,19:47 — Courier K03 dispatched to R02 for #27 (20 min away)
+109,ML JIT,COURIER_WAITING,"19:49 — Courier K02 waits at R12, food #16 not ready"
+112,ML JIT,DELIVERED,19:52 — Order #24 delivered in 29 min
+113,ML JIT,PICKED_UP,19:53 — Courier K02 picked up #16
+113,ML JIT,DISPATCHED,19:53 — Courier K08 dispatched to R02 for #28 (20 min away)
+113,ML JIT,DELIVERED,19:53 — Order #26 delivered in 27 min
+114,ML JIT,DISPATCHED,19:54 — Courier K06 dispatched to R04 for #29 (20 min away)
+114,ML JIT,ORDER_PLACED,19:54 — Order #34 placed at R07 (estimated prep 10 min)
+115,ML JIT,DELIVERED,19:55 — Order #25 delivered in 31 min
+116,ML JIT,DISPATCHED,19:56 — Courier K04 dispatched to R03 for #30 (4 min away)
+116,ML JIT,PICKED_UP,19:56 — Courier K01 picked up #23
+116,ML JIT,PICKED_UP,"19:56 — Courier K07 picked up #22, food waited 26 min"
+116,ML JIT,PICKED_UP,"19:56 — Courier K05 picked up #31, food waited 6 min"
+116,ML JIT,DELIVERED,19:56 — Order #16 delivered in 49 min
+117,ML JIT,DISPATCHED,19:57 — Courier K02 dispatched to R07 for #32 (17 min away)
+117,ML JIT,ORDER_PLACED,19:57 — Order #35 placed at R01 (estimated prep 12 min)
+117,ML JIT,ORDER_PLACED,19:57 — Order #36 placed at R03 (estimated prep 8 min)
+118,ML JIT,ORDER_PLACED,19:58 — Order #37 placed at R04 (estimated prep 10 min)
+119,ML JIT,ORDER_PLACED,19:59 — Order #38 placed at R06 (estimated prep 22 min)
+119,ML JIT,PICKED_UP,"19:59 — Courier K04 picked up #30, food waited 2 min"
+120,ML JIT,ORDER_PLACED,20:00 — Order #39 placed at R12 (estimated prep 20 min)
+120,ML JIT,ORDER_PLACED,20:00 — Order #40 placed at R07 (estimated prep 14 min)
+121,ML JIT,DELIVERED,20:01 — Order #22 delivered in 39 min
+122,ML JIT,DISPATCHED,20:02 — Courier K07 dispatched to R04 for #33 (3 min away)
+124,ML JIT,ORDER_PLACED,20:04 — Order #41 placed at R02 (estimated prep 12 min)
+124,ML JIT,ORDER_PLACED,20:04 — Order #42 placed at R10 (estimated prep 20 min)
+125,ML JIT,DELIVERED,20:05 — Order #30 delivered in 26 min
+125,ML JIT,PICKED_UP,"20:05 — Courier K07 picked up #33, food waited 11 min"
+126,ML JIT,DISPATCHED,20:06 — Courier K04 dispatched to R07 for #34 (7 min away)
+126,ML JIT,ORDER_PLACED,20:06 — Order #43 placed at R01 (estimated prep 10 min)
+126,ML JIT,DELIVERED,20:06 — Order #23 delivered in 42 min
+126,ML JIT,PICKED_UP,"20:06 — Courier K03 picked up #27, food waited 23 min"
+127,ML JIT,DISPATCHED,20:07 — Courier K01 dispatched to R01 for #35 (7 min away)
+128,ML JIT,ORDER_PLACED,20:08 — Order #44 placed at R01 (estimated prep 17 min)
+131,ML JIT,DELIVERED,20:11 — Order #31 delivered in 31 min
+132,ML JIT,DISPATCHED,20:12 — Courier K05 dispatched to R03 for #36 (23 min away)
+132,ML JIT,PICKED_UP,"20:12 — Courier K04 picked up #34, food waited 12 min"
+132,ML JIT,DELIVERED,20:12 — Order #33 delivered in 28 min
+133,ML JIT,DISPATCHED,20:13 — Courier K07 dispatched to R04 for #37 (3 min away)
+133,ML JIT,PICKED_UP,"20:13 — Courier K08 picked up #28, food waited 8 min"
+133,ML JIT,DELIVERED,20:13 — Order #27 delivered in 39 min
+134,ML JIT,DISPATCHED,20:14 — Courier K03 dispatched to R12 for #39 (15 min away)
+134,ML JIT,ORDER_PLACED,20:14 — Order #45 placed at R06 (estimated prep 10 min)
+134,ML JIT,PICKED_UP,"20:14 — Courier K01 picked up #35, food waited 8 min"
+134,ML JIT,PICKED_UP,"20:14 — Courier K02 picked up #32, food waited 14 min"
+134,ML JIT,PICKED_UP,"20:14 — Courier K06 picked up #29, food waited 15 min"
+135,ML JIT,PICKED_UP,"20:15 — Courier K07 picked up #37, food waited 7 min"
+137,ML JIT,DELIVERED,20:17 — Order #28 delivered in 42 min
+138,ML JIT,DISPATCHED,20:18 — Courier K08 dispatched to R06 for #38 (5 min away)
+138,ML JIT,DELIVERED,20:18 — Order #29 delivered in 40 min
+139,ML JIT,DISPATCHED,20:19 — Courier K06 dispatched to R07 for #40 (7 min away)
+142,ML JIT,DELIVERED,20:22 — Order #34 delivered in 29 min
+142,ML JIT,PICKED_UP,"20:22 — Courier K08 picked up #38, food waited 2 min"
+143,ML JIT,DISPATCHED,20:23 — Courier K04 dispatched to R02 for #41 (1 min away)
+143,ML JIT,DELIVERED,20:23 — Order #35 delivered in 27 min
+144,ML JIT,DISPATCHED,20:24 — Courier K01 dispatched to R10 for #42 (23 min away)
+144,ML JIT,PICKED_UP,"20:24 — Courier K04 picked up #41, food waited 12 min"
+145,ML JIT,PICKED_UP,"20:25 — Courier K06 picked up #40, food waited 10 min"
+148,ML JIT,DELIVERED,20:28 — Order #32 delivered in 46 min
+149,ML JIT,DISPATCHED,20:29 — Courier K02 dispatched to R01 for #43 (2 min away)
+149,ML JIT,PICKED_UP,"20:29 — Courier K03 picked up #39, food waited 11 min"
+149,ML JIT,DELIVERED,20:29 — Order #37 delivered in 32 min
+150,ML JIT,DISPATCHED,20:30 — Courier K07 dispatched to R01 for #44 (8 min away)
+151,ML JIT,PICKED_UP,"20:31 — Courier K02 picked up #43, food waited 20 min"
+153,ML JIT,DELIVERED,20:33 — Order #41 delivered in 29 min
+154,ML JIT,DISPATCHED,20:34 — Courier K04 dispatched to R06 for #45 (0 min away)
+154,ML JIT,PICKED_UP,"20:34 — Courier K04 picked up #45, food waited 6 min"
+154,ML JIT,DELIVERED,20:34 — Order #39 delivered in 35 min
+154,ML JIT,PICKED_UP,"20:34 — Courier K05 picked up #36, food waited 24 min"
+157,ML JIT,PICKED_UP,"20:37 — Courier K07 picked up #44, food waited 13 min"
+157,ML JIT,DELIVERED,20:37 — Order #38 delivered in 39 min
+157,ML JIT,DELIVERED,20:37 — Order #43 delivered in 32 min
+159,ML JIT,DELIVERED,20:39 — Order #40 delivered in 40 min
+160,ML JIT,DELIVERED,20:40 — Order #45 delivered in 27 min
+163,ML JIT,DELIVERED,20:43 — Order #36 delivered in 47 min
+165,ML JIT,DELIVERED,20:45 — Order #44 delivered in 38 min
+167,ML JIT,PICKED_UP,"20:47 — Courier K01 picked up #42, food waited 24 min"
+170,ML JIT,DELIVERED,20:50 — Order #42 delivered in 47 min
